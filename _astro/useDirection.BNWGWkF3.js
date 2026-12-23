@@ -1,0 +1,1 @@
+import{i as e}from"./Primitive.Dr4Ass9n.js";import{nt as t,s as n}from"./runtime-core.esm-bundler.Lfn6bfex.js";function r(r){let i=e({dir:t(`ltr`)});return n(()=>r?.value||i.dir?.value||`ltr`)}export{r as t};
