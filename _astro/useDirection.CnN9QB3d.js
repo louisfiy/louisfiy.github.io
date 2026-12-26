@@ -1,0 +1,1 @@
+import{i as e}from"./useId.Bo-XHZDN.js";import{rt as t,s as n}from"./runtime-core.esm-bundler.Df5pMTGx.js";function r(r){let i=e({dir:t(`ltr`)});return n(()=>r?.value||i.dir?.value||`ltr`)}export{r as t};
